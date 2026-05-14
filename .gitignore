@@ -1,0 +1,14 @@
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+local.properties
+.DS_Store
+*.log
+test_results.txt
+test_output.log
+build_output.log
+build_full.log
+build_final.log
+build_final_2.log

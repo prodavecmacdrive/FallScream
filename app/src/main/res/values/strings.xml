@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FallScream</string>
+    <string name="start_service">Start Fall Detection</string>
+    <string name="stop_service">Stop Fall Detection</string>
+    <string name="sensitivity_label">Sensitivity (Impact Threshold): %.1f G</string>
+    <string name="duration_label">Min Fall Duration: %d ms</string>
+    <string name="current_gforce">Current G-Force: %.2f</string>
+    <string name="status_idle">Status: Idle</string>
+    <string name="status_falling">Status: FALLING!</string>
+</resources>
